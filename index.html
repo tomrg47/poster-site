@@ -11,6 +11,7 @@
     <header class="site-header">
         <h1>Self-Improving Semantic Search</h1>
         <h2>By Tom Arnett, Bournemouth University</h2>
+        <h3><a href="mailto:s5512305@bournemouth.ac.uk" class="email">s5512305@bournemouth.ac.uk</a></h3>
     </header>
 
     <main class="content-wrapper">
@@ -27,24 +28,71 @@
         </section>
 
         <section class="poster-details">
+            <h3>How does it work?</h3>
+            <p>Traditional keyword search matches exact words, often missing the true intent behind a query. Semantic search, however, uses advanced language models to understand the meaning and context of both queries and documents. By converting text into vector embeddings, mathematical representations of meaning, the system can find relevant results even if the exact words don’t match.</p>
+            
+
+            <h3>Technical Details</h3>
+            <ul>
+                <li><strong>Text Segmentation:</strong> Content is divided into meaningful chunks.</li>
+                <li><strong>Embedding Generation:</strong> Each chunk is transformed into a dense vector using models like BERT or OpenAI embeddings.</li>
+                <li><strong>Vector Indexing:</strong> Vectors are stored in a database optimized for similarity search.</li>
+                <li><strong>Query Processing:</strong> User queries are embedded and compared to the index to find the most relevant matches.</li>
+            </ul>
+
+            <h3>Benefits Over Keyword Search</h3>
+            <ul>
+                <li>Understands synonyms and paraphrasing.</li>
+                <li>Handles ambiguous or complex queries.</li>
+                <li>Reduces the need for users to know specific terminology.</li>
+                <li>Continuously improves with user feedback.</li>
+            </ul>
+
+            <h3>Challenges and Limitations</h3>
+            <ul>
+                <li>Computational complexity of generating and storing vector embeddings.</li>
+                <li>Requires significant computational resources.</li>
+                <li>Difficulty in interpreting and explaining the model's decisions.</li>
+                <li>May inherit biases from training data.</li>
+                <li>Needs ongoing tuning and evaluation.</li>
+            </ul>
+        </section>
+
+        <section class="poster-details">
             <h3>The Problem</h3>
-            <p>Key word search requires Domain Knowledge to get accurate results[cite: 18].</p>
+            <p>Key word search requires Domain Knowledge to get accurate results.</p>
 
             <h3>The Solution</h3>
             <ul>
-                <li>Ask questions in plain English[cite: 20].</li>
-                <li>Get accurate, site-specific answers[cite: 21].</li>
-                <li>Continuously Improves over time[cite: 22].</li>
-                <li>Site-specific tuning for higher accuracy[cite: 23].</li>
+                <li>Ask questions in plain English.</li>
+                <li>Get accurate, site-specific answers.</li>
+                <li>Continuously Improves over time.</li>
+                <li>Site-specific tuning for higher accuracy.</li>
             </ul>
 
             <h3>Semantic Search Implementation</h3>
             <ul>
-                <li>Domain content segmented into semantic chunks[cite: 25].</li>
-                <li>Chunks encoded into dense vecotor embedings[cite: 26].</li>
-                <li>Stored in a vector index for efficient similarity search[cite: 27].</li>
+                <li>Domain content segmented into semantic chunks.</li>
+                <li>Chunks encoded into dense vector embeddings.</li>
+                <li>Stored in a vector index for efficient similarity search.</li>
+            </ul>
+
+            <h3>Self-Improvement Mechanism</h3>
+            <ul>
+                <li>User interactions and feedback collected.</li>
+                <li>Feedback used to fine-tune the model.</li>
+                <li>Model updates deployed to improve search accuracy.</li>
             </ul>
         </section>
+        
+        <section class="references">
+            <h3>References</h3>
+            <ol>
+                <li>Cai, Y., Bi, K., Fan, Y., Guo, J., Chen, W., & Cheng, X. (2023). <em>L^2R: Lifelong learning for first-stage retrieval with backward-compatible representations</em>. [Conference/Journal details].</li>
+                <li>Karri, N., & Jangam, S. K. (2024). Semantic search with AI vector search. <em>International Journal of AI, BigData, Computational and Management Studies</em>.</li>
+                <li>Lassner, D., Brandl, S., Baillot, A., & Nakajima, S. (2023). Domain-specific word embeddings with structure prediction. <em>Transactions of the Association for Computational Linguistics</em>.</li>
+                <li><em>The value of Google result positioning</em>. (n.d.). [Publisher].</li>
+            </ol>
     </main>
 
     <script src="script.js"></script>

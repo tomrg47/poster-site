@@ -81,6 +81,7 @@ canvas:active {
     padding: 2rem;
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
 }
 
 .poster-details h3 {
@@ -144,4 +145,14 @@ canvas:active {
 .canvas-controls button:hover,
 .canvas-controls button:active {
     background: rgba(0, 59, 92, 1);
+}
+
+.references {
+    margin-top: 2rem;
+}
+
+.email {
+    color: #e0e0e0;
+    text-decoration: underline;
+    cursor: pointer;
 }
