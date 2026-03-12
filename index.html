@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Self-Improving Semantic Search - Tom Arnett</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Self-Improving Semantic Search</h1>
+        <h2>By Tom Arnett, Bournemouth University</h2>
+    </header>
+
+    <main class="content-wrapper">
+        <section class="interactive-poster">
+            <section class="interactive-poster">
+            <div class="canvas-container">
+                <canvas id="posterCanvas"></canvas>
+                <div class="canvas-controls">
+                    <button id="zoomInBtn" aria-label="Zoom In">+</button>
+                    <button id="zoomOutBtn" aria-label="Zoom Out">-</button>
+                </div>
+            </div>
+            <p class="canvas-instructions">Desktop: Scroll to zoom, click and drag to pan. Mobile: Pinch to zoom.</p>
+        </section>
+
+        <section class="poster-details">
+            <h3>The Problem</h3>
+            <p>Key word search requires Domain Knowledge to get accurate results[cite: 18].</p>
+
+            <h3>The Solution</h3>
+            <ul>
+                <li>Ask questions in plain English[cite: 20].</li>
+                <li>Get accurate, site-specific answers[cite: 21].</li>
+                <li>Continuously Improves over time[cite: 22].</li>
+                <li>Site-specific tuning for higher accuracy[cite: 23].</li>
+            </ul>
+
+            <h3>Semantic Search Implementation</h3>
+            <ul>
+                <li>Domain content segmented into semantic chunks[cite: 25].</li>
+                <li>Chunks encoded into dense vecotor embedings[cite: 26].</li>
+                <li>Stored in a vector index for efficient similarity search[cite: 27].</li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
